@@ -1,20 +1,7 @@
-Road Team            Home Team            Predicted    Win%         774-767
-Jax State            Liberty              -12.23       76.9%
-Louisiana Tech       Georgia Southern     -6.37        65.0%
-San Diego State      Boise State          -25.73       93.8%
-Texas Tech           Utah                 -11.44       75.4%
-North Dakota State   New Mexico           -6.99        66.4%
-Wake Forest          Miami FL             -1.95        54.9%
-Toledo               Buffalo              8.86         30.2%
-North Dakota         Mercer               8.22         31.6%
-Tennessee Tech       Youngstown State     -11.57       75.7%
-Alabama A&M          Prairie View         -3.69        59.0%
-Lehigh               SF Austin            -16.36       83.6%
-Austin Peay          Lamar                -12.14       76.7%
-Harvard              Montana State        -14.86       81.3%
-Weber State          South Dakota State   -19.51       87.8%
-Texas                Georgia              -6.05        64.3%
-Montana              Tarleton State       -4.25        60.3%
-North Texas          UTSA                 -2.66        56.6%
-Indiana              UCLA                 3.04         43.1%
-Northern Arizona     South Dakota         -6.97        66.4%
+Road Team            Home Team            Predicted    Win%         782-778
+Mercer               Montana State        -13.13       78.5%
+Prairie View         SC State             -0.82        52.3%
+Youngstown State     South Dakota State   -8.71        70.0%
+Navy                 Army                 -2.87        57.1%
+Austin Peay          SF Austin            -18.63       86.8%
+South Dakota         Tarleton State       -0.72        52.0%
