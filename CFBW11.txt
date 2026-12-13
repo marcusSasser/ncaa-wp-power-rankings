@@ -1,7 +1,12 @@
-Road Team            Home Team            Predicted    Win%         782-778
-Mercer               Montana State        -13.13       78.5%
-Prairie View         SC State             -0.82        52.3%
-Youngstown State     South Dakota State   -8.71        70.0%
-Navy                 Army                 -2.87        57.1%
-Austin Peay          SF Austin            -18.63       86.8%
-South Dakota         Tarleton State       -0.72        52.0%
+Road Team            Home Team            Predicted    Win%         787-779
+Kennesaw State       Tulsa                -7.21        66.9%
+Buffalo              North Texas          -12.77       77.8%
+South Alabama        Fresno State         1.50         46.8%
+UConn                FAU                  -5.72        63.6%
+Cincinnati           Alabama              -20.33       88.8%
+Indiana              BYU                  -7.50        67.5%
+Iowa                 Tennessee            -5.59        63.3%
+Boise State          Texas                -14.30       80.4%
+South Dakota         South Dakota State   -9.04        70.7%
+Texas Tech           Miami FL             -7.24        66.9%
+SF Austin            Montana State        -2.26        55.7%
