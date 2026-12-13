@@ -1,267 +1,267 @@
 Ranking    Team                Record     Conf       SubDiv     Rating     MoV        SoS        Last Year
-1          Georgia             12-1       SEC        FBS        1.188      1          24         7
-2          Notre Dame          11-1       -          FBS        1.030      3          49         3
-3          Utah                13-0       B12        FBS        1.006      6          19         9
-4          Texas               10-3       SEC        FBS        0.964      39         1          21
-5          LSU                 7-5        SEC        FBS        0.902      25         8          38
-6          Alabama             9-3        SEC        FBS        0.891      27         10         13
-7          Miami FL            11-2       ACC        FBS        0.883      8          43         6
-8          Tennessee           10-2       SEC        FBS        0.880      18         18         14
-9          Wake Forest         12-1       ACC        FBS        0.854      5          64         44
-10         Ohio State          8-4        B10        FBS        0.850      23         17         4
-11         BYU                 10-2       B12        FBS        0.840      17         32         16
-12         USC                 9-3        B10        FBS        0.808      20         36         12
+1          Georgia             12-1       SEC        FBS        1.185      1          24         7
+2          Notre Dame          11-1       -          FBS        1.029      3          50         3
+3          Utah                13-0       B12        FBS        1.008      6          18         9
+4          Texas               10-3       SEC        FBS        0.962      36         1          21
+5          LSU                 7-5        SEC        FBS        0.900      24         8          38
+6          Alabama             9-3        SEC        FBS        0.887      26         10         13
+7          Miami FL            11-2       ACC        FBS        0.882      8          44         6
+8          Tennessee           10-2       SEC        FBS        0.876      17         19         14
+9          Wake Forest         12-1       ACC        FBS        0.853      5          65         44
+10         Ohio State          8-4        B10        FBS        0.850      22         17         4
+11         BYU                 10-2       B12        FBS        0.842      16         31         16
+12         USC                 9-3        B10        FBS        0.809      19         36         12
 13         Iowa                10-2       B10        FBS        0.808      14         53         15
-14         Texas Tech          11-2       B12        FBS        0.774      31         31         5
-15         Arizona             9-3        B12        FBS        0.753      26         42         32
-16         Houston             9-3        B12        FBS        0.742      37         33         43
-17         Florida             8-4        SEC        FBS        0.734      84         4          47
-18         Mississippi         8-4        SEC        FBS        0.733      76         7          8
-19         Indiana             11-2       B10        FBS        0.730      19         57         1
-20         Kentucky            8-4        SEC        FBS        0.719      96         3          55
-21         Oregon              8-4        B10        FBS        0.716      53         20         2
-22         Missouri            7-5        SEC        FBS        0.709      83         9          37
-23         Oklahoma            8-4        SEC        FBS        0.696      94         5          11
-24         Boise State         11-2       P12        FBS        0.688      12         74         61
-25         Auburn              8-4        SEC        FBS        0.666      91         13         34
-26         Nebraska            7-5        B10        FBS        0.661      42         52         52
-27         Baylor              6-6        B12        FBS        0.652      80         23         70
-28         Louisville          8-4        ACC        FBS        0.623      60         41         28
-29         UCLA                10-3       B10        FBS        0.622      55         47         90
+14         Texas Tech          11-2       B12        FBS        0.776      30         30         5
+15         Arizona             9-3        B12        FBS        0.756      25         41         32
+16         Houston             9-3        B12        FBS        0.744      34         33         43
+17         Florida             8-4        SEC        FBS        0.732      84         4          47
+18         Indiana             11-2       B10        FBS        0.730      18         57         1
+19         Mississippi         8-4        SEC        FBS        0.730      75         7          8
+20         Oregon              8-4        B10        FBS        0.717      53         20         2
+21         Kentucky            8-4        SEC        FBS        0.715      96         3          55
+22         Missouri            7-5        SEC        FBS        0.707      82         9          37
+23         Oklahoma            8-4        SEC        FBS        0.694      95         5          11
+24         Boise State         11-2       P12        FBS        0.690      12         75         61
+25         Auburn              8-4        SEC        FBS        0.663      91         13         34
+26         Nebraska            7-5        B10        FBS        0.662      40         52         52
+27         Baylor              6-6        B12        FBS        0.657      79         23         70
+28         UCLA                10-3       B10        FBS        0.622      55         45         90
+29         Louisville          8-4        ACC        FBS        0.621      60         42         28
 30         Wisconsin           8-4        B10        FBS        0.621      56         46         75
-31         Northwestern        7-5        B10        FBS        0.618      80         35         49
-32         Penn State          7-5        B10        FBS        0.590      40         67         22
-33         South Carolina      6-6        SEC        FBS        0.572      115        16         53
-34         Texas A&M           4-8        SEC        FBS        0.572      133        11         10
-35         Duke                7-5        ACC        FBS        0.555      57         63         58
-36         North Carolina      6-6        ACC        FBS        0.550      105        29         103
-37         Oklahoma State      8-4        B12        FBS        0.550      87         40         135
-38         Kansas              4-8        B12        FBS        0.544      97         37         63
-39         Texas State         7-5        P12        FBS        0.526      59         68         87
-40         Georgia Southern    9-4        SB         FBS        0.525      24         83         109
-41         TCU                 5-7        B12        FBS        0.521      119        27         23
-42         Oregon State        7-5        P12        FBS        0.517      46         73         143
+31         Northwestern        7-5        B10        FBS        0.620      80         34         49
+32         Penn State          7-5        B10        FBS        0.590      37         68         22
+33         South Carolina      6-6        SEC        FBS        0.570      116        16         53
+34         Texas A&M           4-8        SEC        FBS        0.569      133        11         10
+35         Duke                7-5        ACC        FBS        0.553      57         63         58
+36         Oklahoma State      8-4        B12        FBS        0.551      87         40         135
+37         North Carolina      6-6        ACC        FBS        0.548      106        29         103
+38         Kansas              4-8        B12        FBS        0.546      97         37         63
+39         Texas State         7-5        P12        FBS        0.528      59         67         87
+40         Georgia Southern    9-4        SB         FBS        0.525      23         83         109
+41         TCU                 5-7        B12        FBS        0.523      120        27         23
+42         Oregon State        7-5        P12        FBS        0.519      46         73         143
 43         James Madison       9-3        SB         FBS        0.511      10         126        40
-44         New Mexico          11-2       MW         FBS        0.505      13         117        77
-45         Virginia            7-5        ACC        FBS        0.505      64         70         26
-46         Liberty             11-2       CUSA       FBS        0.473      9          135        113
-47         Colorado            5-7        B12        FBS        0.456      155        21         76
-48         Iowa State          6-6        B12        FBS        0.455      147        28         25
-49         SMU                 7-5        ACC        FBS        0.449      105        56         19
-50         Illinois            6-6        B10        FBS        0.448      143        34         27
-51         Clemson             8-4        ACC        FBS        0.446      125        45         46
-52         Arizona State       6-6        B12        FBS        0.443      135        39         50
-53         Arkansas            4-8        SEC        FBS        0.440      213        2          67
-54         Florida State       5-7        ACC        FBS        0.426      132        48         51
-55         Washington          8-4        B10        FBS        0.421      149        38         17
-56         North Dakota State  10-3       MW         FBS        0.419      16         133        45
-57         West Virginia       5-7        B12        FBS        0.416      164        26         106
-58         Mississippi State   5-7        SEC        FBS        0.409      192        12         60
-59         Michigan            6-6        B10        FBS        0.408      163        30         18
+44         New Mexico          11-2       MW         FBS        0.506      13         117        77
+45         Virginia            7-5        ACC        FBS        0.503      63         70         26
+46         Liberty             11-2       CUSA       FBS        0.472      9          135        113
+47         Colorado            5-7        B12        FBS        0.458      155        21         76
+48         Iowa State          6-6        B12        FBS        0.456      147        28         25
+49         SMU                 7-5        ACC        FBS        0.448      105        56         19
+50         Illinois            6-6        B10        FBS        0.448      143        35         27
+51         Arizona State       6-6        B12        FBS        0.444      135        39         50
+52         Clemson             8-4        ACC        FBS        0.443      125        47         46
+53         Arkansas            4-8        SEC        FBS        0.438      213        2          67
+54         Florida State       5-7        ACC        FBS        0.424      132        48         51
+55         Washington          8-4        B10        FBS        0.422      149        38         17
+56         North Dakota State  10-3       MW         FBS        0.420      15         133        45
+57         West Virginia       5-7        B12        FBS        0.416      165        26         106
+58         Michigan            6-6        B10        FBS        0.408      163        32         18
+59         Mississippi State   5-7        SEC        FBS        0.406      192        12         60
 60         Cincinnati          6-6        B12        FBS        0.405      179        22         54
-61         Pitt                6-6        ACC        FBS        0.399      92         71         20
-62         Louisiana           9-3        SB         FBS        0.393      33         106        138
-63         Louisiana Tech      9-4        SB         FBS        0.386      52         85         91
-64         North Texas         8-5        Amer       FBS        0.383      63         82         29
-65         UTSA                11-2       Amer       FBS        0.380      73         78         56
-66         Vanderbilt          4-8        SEC        FBS        0.370      209        6          24
-67         UCF                 6-6        B12        FBS        0.366      157        44         86
-68         South Dakota State  11-2       MVC        FCS        0.366      4          161        112
-69         Virginia Tech       6-6        ACC        FBS        0.356      89         77         89
-70         Minnesota           6-6        B10        FBS        0.344      164        50         72
-71         FAU                 8-4        Amer       FBS        0.341      48         102        104
-72         SF Austin           12-1       SL         FCS        0.330      2          197        110
-73         Purdue              3-9        B10        FBS        0.330      202        15         84
-74         Stanford            7-5        ACC        FBS        0.327      173        51         94
-75         Montana State       12-1       BSky       FCS        0.312      11         158        42
+61         Pitt                6-6        ACC        FBS        0.397      92         72         20
+62         Louisiana           9-3        SB         FBS        0.393      31         105        138
+63         Louisiana Tech      9-4        SB         FBS        0.387      52         86         91
+64         North Texas         8-5        Amer       FBS        0.384      62         82         29
+65         South Dakota State  12-2       MVC        FCS        0.383      4          159        112
+66         UTSA                11-2       Amer       FBS        0.380      72         78         56
+67         UCF                 6-6        B12        FBS        0.367      156        43         86
+68         Vanderbilt          4-8        SEC        FBS        0.365      209        6          24
+69         SF Austin           13-1       SL         FCS        0.364      2          193        110
+70         Virginia Tech       6-6        ACC        FBS        0.354      89         77         89
+71         Montana State       13-1       BSky       FCS        0.353      7          156        42
+72         Minnesota           6-6        B10        FBS        0.344      164        49         72
+73         FAU                 8-4        Amer       FBS        0.342      48         102        104
+74         Purdue              3-9        B10        FBS        0.330      202        15         84
+75         Stanford            7-5        ACC        FBS        0.325      173        51         94
 76         Western Michigan    8-4        MAC        FBS        0.311      50         116        71
-77         Air Force           9-3        MW         FBS        0.305      47         121        118
+77         Air Force           9-3        MW         FBS        0.306      47         121        118
 78         Michigan State      4-8        B10        FBS        0.295      200        25         66
-79         Jax State           10-3       CUSA       FBS        0.295      58         114        119
-80         South Alabama       7-5        SB         FBS        0.292      66         107        136
+79         Jax State           10-3       CUSA       FBS        0.294      58         114        119
+80         South Alabama       7-5        SB         FBS        0.292      65         107        136
 81         Memphis             8-4        Amer       FBS        0.289      49         125        68
-82         Utah State          5-7        P12        FBS        0.286      159        65         88
-83         Toledo              11-2       MAC        FBS        0.282      34         136        65
-84         NC State            5-7        ACC        FBS        0.281      171        60         33
-85         Syracuse            5-7        ACC        FBS        0.279      172        61         97
-86         UConn               7-5        -          FBS        0.272      72         110        82
-87         Kansas State        4-8        B12        FBS        0.270      180        58         35
+82         Utah State          5-7        P12        FBS        0.288      158        64         88
+83         Toledo              11-2       MAC        FBS        0.283      32         137        65
+84         NC State            5-7        ACC        FBS        0.279      171        62         33
+85         Syracuse            5-7        ACC        FBS        0.278      172        61         97
+86         Kansas State        4-8        B12        FBS        0.272      180        58         35
+87         UConn               7-5        -          FBS        0.272      71         110        82
 88         Maryland            4-8        B10        FBS        0.268      186        54         62
-89         Fresno State        6-6        P12        FBS        0.258      137        75         98
-90         Tulsa               7-5        Amer       FBS        0.255      86         96         101
-91         South Dakota        10-3       MVC        FCS        0.236      35         145        105
-92         Miami OH            8-4        MAC        FBS        0.234      75         124        100
-93         Youngstown State    9-3        MVC        FCS        0.225      32         147        117
-94         Georgia Tech        3-9        ACC        FBS        0.222      237        14         41
-95         Army                6-5        Amer       FBS        0.216      95         101        69
-96         UNLV                8-4        MW         FBS        0.213      108        91         78
-97         Boston College      5-7        ACC        FBS        0.211      194        59         99
-98         Tarleton State      13-0       UAC        FCS        0.188      7          195        83
-99         Ohio                8-4        MAC        FBS        0.176      82         134        81
+89         Fresno State        6-6        P12        FBS        0.260      137        74         98
+90         Tulsa               7-5        Amer       FBS        0.256      86         96         101
+91         South Dakota        11-3       MVC        FCS        0.234      39         143        105
+92         Miami OH            8-4        MAC        FBS        0.233      74         124        100
+93         Army                7-5        Amer       FBS        0.223      94         100        69
+94         Georgia Tech        3-9        ACC        FBS        0.217      237        14         41
+95         UNLV                8-4        MW         FBS        0.214      108        91         78
+96         Boston College      5-7        ACC        FBS        0.209      194        59         99
+97         Youngstown State    9-4        MVC        FCS        0.203      45         144        117
+98         Tarleton State      13-1       UAC        FCS        0.190      11         186        83
+99         Ohio                8-4        MAC        FBS        0.176      81         134        81
 100        Georgia State       5-7        SB         FBS        0.167      99         119        159
-101        Nevada              5-7        MW         FBS        0.148      139        90         157
-102        North Dakota        9-5        MVC        FCS        0.146      54         146        74
-103        Navy                5-6        Amer       FBS        0.145      156        81         57
-104        Middle Tennessee    7-5        CUSA       FBS        0.130      112        123        173
-105        Lamar               10-3       SL         FCS        0.126      28         172        179
-106        Cal                 4-8        ACC        FBS        0.126      210        66         79
-107        San Diego State     6-7        P12        FBS        0.119      206        69         59
-108        Washington State    3-9        P12        FBS        0.112      199        72         48
-109        Northern Arizona    10-4       BSky       FCS        0.093      67         151        129
-110        USF                 7-5        Amer       FBS        0.088      116        132        31
-111        Kennesaw State      6-6        CUSA       FBS        0.084      144        111        92
-112        App State           7-5        SB         FBS        0.081      124        129        139
-113        Buffalo             9-4        MAC        FBS        0.079      128        127        147
-114        East Carolina       7-5        Amer       FBS        0.078      140        118        39
-115        Wyoming             7-5        MW         FBS        0.073      129        128        140
-116        Montana             9-5        BSky       FCS        0.069      69         154        73
-117        Mercer              11-2       SoCon      FCS        0.067      30         184        120
-118        Tennessee Tech      10-4       SoCon      FCS        0.065      44         165        114
-119        Rutgers             3-9        B10        FBS        0.052      242        55         64
-120        Delaware            6-6        CUSA       FBS        0.042      158        112        142
-121        FIU                 5-7        CUSA       FBS        0.040      140        130        125
+101        Nevada              5-7        MW         FBS        0.152      139        89         157
+102        North Dakota        9-5        MVC        FCS        0.144      54         148        74
+103        Navy                5-7        Amer       FBS        0.139      162        81         57
+104        Lamar               10-3       SL         FCS        0.132      29         169        179
+105        Middle Tennessee    7-5        CUSA       FBS        0.130      112        123        173
+106        Cal                 4-8        ACC        FBS        0.124      210        66         79
+107        San Diego State     6-7        P12        FBS        0.121      206        69         59
+108        Washington State    3-9        P12        FBS        0.114      199        71         48
+109        Northern Arizona    10-4       BSky       FCS        0.102      66         150        129
+110        USF                 7-5        Amer       FBS        0.088      117        132        31
+111        Kennesaw State      6-6        CUSA       FBS        0.083      144        111        92
+112        App State           7-5        SB         FBS        0.080      124        129        139
+113        Buffalo             9-4        MAC        FBS        0.079      128        128        147
+114        Montana             9-5        BSky       FCS        0.078      68         153        73
+115        East Carolina       7-5        Amer       FBS        0.077      141        118        39
+116        Wyoming             7-5        MW         FBS        0.075      129        127        140
+117        Tennessee Tech      10-4       SoCon      FCS        0.053      42         167        114
+118        Rutgers             3-9        B10        FBS        0.052      242        55         64
+119        Delaware            6-6        CUSA       FBS        0.041      157        112        142
+120        FIU                 5-7        CUSA       FBS        0.040      140        130        125
+121        Troy                4-8        SB         FBS        0.034      191        84         128
 122        Central Michigan    6-6        MAC        FBS        0.033      169        104        96
-123        Troy                4-8        SB         FBS        0.033      191        84         128
-124        Tulane              6-6        Amer       FBS        0.030      198        80         30
+123        Tulane              6-6        Amer       FBS        0.031      198        80         30
+124        Mercer              11-3       SoCon      FCS        0.026      43         177        120
 125        Marshall            7-5        SB         FBS        0.020      182        98         107
-126        Arkansas State      5-7        SB         FBS        0.017      175        108        108
-127        UAB                 6-6        Amer       FBS        0.015      178        105        156
+126        Arkansas State      5-7        SB         FBS        0.017      175        109        108
+127        UAB                 6-6        Amer       FBS        0.013      178        106        156
 128        Coastal Carolina    4-8        SB         FBS        0.007      193        88         133
-129        San Jose State      5-8        MW         FBS        -0.001     189        97         144
-130        Rice                2-10       Amer       FBS        -0.010     222        76         148
-131        Harvard             9-3        Ivy        FCS        -0.010     43         191        122
-132        Hawai'i             4-8        MW         FBS        -0.016     174        122        85
-133        Idaho State         7-6        BSky       FCS        -0.018     88         157        121
-134        Illinois State      8-5        MVC        FCS        -0.022     71         169        80
-135        Missouri State      4-8        CUSA       FBS        -0.026     185        115        124
-136        Western Kentucky    4-8        CUSA       FBS        -0.028     201        87         131
-137        UMass               6-6        MAC        FBS        -0.035     117        150        232
-138        Idaho               5-7        BSky       FCS        -0.036     153        137        174
-139        Weber State         9-5        BSky       FCS        -0.042     103        155        186
-140        Incarnate Word      8-5        SL         FCS        -0.045     51         189        181
-141        Austin Peay         10-4       UAC        FCS        -0.045     62         180        130
-142        Chattanooga         7-5        SoCon      FCS        -0.051     85         164        217
-143        Eastern Michigan    5-7        MAC        FBS        -0.069     184        131        166
-144        Lehigh              11-3       PL         FCS        -0.077     38         214        95
-145        Colorado State      3-9        P12        FBS        -0.082     260        62         158
+129        San Jose State      5-8        MW         FBS        0.002      189        97         144
+130        Harvard             9-3        Ivy        FCS        -0.007     41         190        122
+131        Rice                2-10       Amer       FBS        -0.009     222        76         148
+132        Idaho State         7-6        BSky       FCS        -0.010     88         158        121
+133        Hawai'i             4-8        MW         FBS        -0.014     174        122        85
+134        Illinois State      8-5        MVC        FCS        -0.022     70         172        80
+135        Idaho               5-7        BSky       FCS        -0.027     153        136        174
+136        Missouri State      4-8        CUSA       FBS        -0.027     185        115        124
+137        Western Kentucky    4-8        CUSA       FBS        -0.029     201        87         131
+138        Weber State         9-5        BSky       FCS        -0.032     103        155        186
+139        UMass               6-6        MAC        FBS        -0.035     118        151        232
+140        Incarnate Word      8-5        SL         FCS        -0.036     51         188        181
+141        Chattanooga         7-5        SoCon      FCS        -0.064     85         168        217
+142        Eastern Michigan    5-7        MAC        FBS        -0.068     184        131        166
+143        Austin Peay         10-5       UAC        FCS        -0.073     83         173        130
+144        Lehigh              11-3       PL         FCS        -0.075     35         213        95
+145        Colorado State      3-9        P12        FBS        -0.080     260        60         158
 146        Temple              3-9        Amer       FBS        -0.086     203        103        115
-147        ETSU                7-5        SoCon      FCS        -0.088     79         183        145
-148        Abilene Christian   6-6        UAC        FCS        -0.088     170        138        116
-149        Bowling Green       3-9        MAC        FBS        -0.096     215        95         146
-150        Ball State          3-9        MAC        FBS        -0.124     220        100        182
-151        Western Illinois    8-5        OVC        FCS        -0.129     61         204        220
+147        Abilene Christian   6-6        UAC        FCS        -0.092     170        139        116
+148        Bowling Green       3-9        MAC        FBS        -0.096     215        95         146
+149        ETSU                7-5        SoCon      FCS        -0.100     78         187        145
+150        Ball State          3-9        MAC        FBS        -0.124     220        101        182
+151        Western Illinois    8-5        OVC        FCS        -0.134     61         206        220
 152        Southern Miss       4-8        SB         FBS        -0.139     228        94         123
-153        Campbell            8-4        CAA        FCS        -0.150     74         201        219
-154        North Alabama       7-5        UAC        FCS        -0.153     127        166        211
-155        Western Carolina    7-5        SoCon      FCS        -0.156     126        168        141
-156        Monmouth            9-4        CAA        FCS        -0.162     78         203        164
-157        Southern Utah       6-6        BSky       FCS        -0.173     111        177        134
-158        Colgate             7-5        PL         FCS        -0.174     65         219        197
-159        Albany              8-5        CAA        FCS        -0.176     70         216        231
-160        Northern Iowa       4-7        MVC        FCS        -0.180     195        141        212
-161        Akron               2-10       MAC        FBS        -0.181     236        99         155
-162        New Mexico State    3-9        CUSA       FBS        -0.182     226        120        160
+153        Campbell            8-4        CAA        FCS        -0.155     73         202        219
+154        North Alabama       7-5        UAC        FCS        -0.158     127        164        211
+155        Monmouth            9-4        CAA        FCS        -0.164     77         203        164
+156        Southern Utah       6-6        BSky       FCS        -0.166     112        178        134
+157        Western Carolina    7-5        SoCon      FCS        -0.168     126        171        141
+158        Colgate             7-5        PL         FCS        -0.173     64         218        197
+159        Albany              8-5        CAA        FCS        -0.177     69         216        231
+160        Northern Iowa       4-7        MVC        FCS        -0.180     195        140        212
+161        Akron               2-10       MAC        FBS        -0.182     236        99         155
+162        New Mexico State    3-9        CUSA       FBS        -0.183     226        120        160
 163        Kent State          3-9        MAC        FBS        -0.183     230        113        162
-164        Villanova           7-5        PL         FCS        -0.197     68         223        127
-165        Charlotte           1-11       Amer       FBS        -0.202     247        89         189
-166        Southern Illinois   5-7        MVC        FCS        -0.205     197        143        93
-167        Old Dominion        3-9        SB         FBS        -0.208     245        92         36
-168        SE Louisiana        6-6        SL         FCS        -0.215     138        175        126
-169        Eastern Kentucky    4-8        UAC        FCS        -0.217     177        156        191
-170        UC Davis            8-4        BSky       FCS        -0.220     122        185        102
-171        Louisiana-Monroe    2-10       SB         FBS        -0.227     250        93         167
-172        SC State            10-2       MEAC       FCS        -0.234     15         257        161
-173        Wofford             5-7        SoCon      FCS        -0.235     150        173        177
-174        SE Missouri State   7-5        OVC        FCS        -0.235     107        198        215
-175        Cornell             4-6        Ivy        FCS        -0.236     113        196        216
-176        CCSU                6-5        NEC        FCS        -0.236     77         228        206
-177        Dartmouth           5-5        Ivy        FCS        -0.243     120        193        153
-178        Princeton           6-4        Ivy        FCS        -0.253     102        206        188
+164        Villanova           7-5        PL         FCS        -0.198     67         222        127
+165        Charlotte           1-11       Amer       FBS        -0.204     247        90         189
+166        SE Louisiana        6-6        SL         FCS        -0.207     138        174        126
+167        Southern Illinois   5-7        MVC        FCS        -0.207     197        146        93
+168        Old Dominion        3-9        SB         FBS        -0.209     245        92         36
+169        UC Davis            8-4        BSky       FCS        -0.213     122        182        102
+170        Prairie View        9-5        SWAC       FCS        -0.217     109        196        202
+171        Eastern Kentucky    4-8        UAC        FCS        -0.224     177        157        191
+172        Louisiana-Monroe    2-10       SB         FBS        -0.227     250        93         167
+173        CCSU                6-5        NEC        FCS        -0.233     76         228        206
+174        Cornell             4-6        Ivy        FCS        -0.235     114        197        216
+175        SE Missouri State   7-5        OVC        FCS        -0.239     107        198        215
+176        Dartmouth           5-5        Ivy        FCS        -0.243     121        194        153
+177        Wofford             5-7        SoCon      FCS        -0.244     150        175        177
+178        Princeton           6-4        Ivy        FCS        -0.252     102        205        188
 179        Yale                6-4        Ivy        FCS        -0.253     101        207        111
-180        Prairie View        8-5        SWAC       FCS        -0.257     121        194        202
-181        Sam Houston         1-11       CUSA       FBS        -0.258     249        109        203
-182        Alabama A&M         9-4        SWAC       FCS        -0.283     21         256        253
-183        Furman              4-8        SoCon      FCS        -0.292     176        170        199
-184        West Florida        5-5        UAC        FCS        -0.292     160        178        -
-185        Pine Bluff          7-4        SWAC       FCS        -0.293     45         247        255
-186        Central Arkansas    5-7        UAC        FCS        -0.302     187        163        204
-187        Brown               6-4        Ivy        FCS        -0.302     114        218        195
-188        UTRGV               6-6        SL         FCS        -0.307     166        179        190
-189        Eastern Washington  3-9        BSky       FCS        -0.318     223        149        175
-190        Butler              10-2       PFL        FCS        -0.319     22         261        226
-191        Jackson State       8-3        SWAC       FCS        -0.323     29         260        194
-192        Northern Illinois   1-11       MW         FBS        -0.323     263        79         150
-193        McNeese             5-7        SL         FCS        -0.335     190        174        214
-194        Portland State      3-9        BSky       FCS        -0.340     243        139        222
-195        St. Thomas          9-3        PFL        FCS        -0.343     41         252        184
-196        Murray State        3-9        MVC        FCS        -0.346     240        140        230
-197        Southern            7-5        SWAC       FCS        -0.347     90         236        260
-198        Houston Christian   5-7        SL         FCS        -0.348     148        202        254
-199        Cal Poly            4-8        BSky       FCS        -0.354     204        160        154
-200        Northern Colorado   3-9        BSky       FCS        -0.363     227        153        185
-201        Holy Cross          7-5        PL         FCS        -0.363     152        205        201
-202        UTEP                1-11       MW         FBS        -0.368     264        86         171
-203        Gardner-Webb        3-9        OVC        FCS        -0.370     188        182        152
-204        Richmond            7-5        PL         FCS        -0.371     134        224        213
-205        Stony Brook         6-6        CAA        FCS        -0.371     104        235        176
-206        Penn                5-5        Ivy        FCS        -0.377     151        211        165
-207        Samford             4-8        SoCon      FCS        -0.386     233        152        247
-208        Dayton              10-2       PFL        FCS        -0.392     36         262        221
-209        Bryant              8-4        CAA        FCS        -0.395     142        225        233
-210        Sac State           2-10       MAC        FBS        -0.412     257        142        137
-211        Duquesne            6-5        NEC        FCS        -0.436     118        238        209
-212        NC Central          6-6        MEAC       FCS        -0.437     110        242        163
-213        Lindenwood          5-6        OVC        FCS        -0.439     161        222        178
-214        Charleston Southern 4-8        OVC        FCS        -0.446     181        209        205
-215        Rhode Island        5-7        CAA        FCS        -0.448     154        230        132
-216        Indiana State       2-10       MVC        FCS        -0.451     258        148        183
-217        Grambling           5-6        SWAC       FCS        -0.452     123        240        239
-218        Elon                6-6        CAA        FCS        -0.456     100        249        172
-219        Eastern Illinois    4-8        OVC        FCS        -0.463     217        176        227
-220        Utah Tech           1-11       BSky       FCS        -0.465     259        144        224
-221        The Citadel         3-9        SoCon      FCS        -0.471     241        159        200
-222        UT Martin           6-6        OVC        FCS        -0.489     211        192        193
-223        Robert Morris       6-6        NEC        FCS        -0.493     130        244        245
-224        East Texas A&M      3-9        SL         FCS        -0.493     238        162        228
-225        Alabama State       7-5        SWAC       FCS        -0.498     98         251        170
-226        Sacred Heart        5-6        CAA        FCS        -0.500     146        237        218
-227        NC A&T              5-7        CAA        FCS        -0.504     168        234        257
+180        Sam Houston         1-11       CUSA       FBS        -0.257     249        108        203
+181        SC State            10-3       MEAC       FCS        -0.273     27         253        161
+182        Alabama A&M         9-4        SWAC       FCS        -0.274     20         257        253
+183        Pine Bluff          7-4        SWAC       FCS        -0.286     44         247        255
+184        West Florida        5-5        UAC        FCS        -0.298     159        181        -
+185        UTRGV               6-6        SL         FCS        -0.300     166        180        190
+186        Brown               6-4        Ivy        FCS        -0.302     115        217        195
+187        Furman              4-8        SoCon      FCS        -0.306     176        176        199
+188        Central Arkansas    5-7        UAC        FCS        -0.308     187        163        204
+189        Eastern Washington  3-9        BSky       FCS        -0.308     223        147        175
+190        Butler              10-2       PFL        FCS        -0.313     21         261        226
+191        Jackson State       8-3        SWAC       FCS        -0.319     28         260        194
+192        Northern Illinois   1-11       MW         FBS        -0.322     263        79         150
+193        McNeese             5-7        SL         FCS        -0.328     190        170        214
+194        Portland State      3-9        BSky       FCS        -0.333     243        138        222
+195        Southern            7-5        SWAC       FCS        -0.340     90         236        260
+196        Houston Christian   5-7        SL         FCS        -0.340     148        200        254
+197        St. Thomas          9-3        PFL        FCS        -0.342     38         255        184
+198        Cal Poly            4-8        BSky       FCS        -0.344     204        160        154
+199        Murray State        3-9        MVC        FCS        -0.347     240        141        230
+200        Northern Colorado   3-9        BSky       FCS        -0.353     227        152        185
+201        Holy Cross          7-5        PL         FCS        -0.363     152        204        201
+202        UTEP                1-11       MW         FBS        -0.366     264        85         171
+203        Stony Brook         6-6        CAA        FCS        -0.373     104        235        176
+204        Richmond            7-5        PL         FCS        -0.373     134        223        213
+205        Gardner-Webb        3-9        OVC        FCS        -0.375     188        184        152
+206        Penn                5-5        Ivy        FCS        -0.377     151        209        165
+207        Dayton              10-2       PFL        FCS        -0.392     33         262        221
+208        Bryant              8-4        CAA        FCS        -0.396     142        225        233
+209        Samford             4-8        SoCon      FCS        -0.397     233        154        247
+210        Sac State           2-10       MAC        FBS        -0.411     257        142        137
+211        Duquesne            6-5        NEC        FCS        -0.438     119        239        209
+212        Lindenwood          5-6        OVC        FCS        -0.442     160        224        178
+213        NC Central          6-6        MEAC       FCS        -0.442     111        242        163
+214        Grambling           5-6        SWAC       FCS        -0.444     123        237        239
+215        Rhode Island        5-7        CAA        FCS        -0.450     154        230        132
+216        Charleston Southern 4-8        OVC        FCS        -0.452     181        214        205
+217        Indiana State       2-10       MVC        FCS        -0.453     258        149        183
+218        Utah Tech           1-11       BSky       FCS        -0.454     259        145        224
+219        Elon                6-6        CAA        FCS        -0.458     100        249        172
+220        Eastern Illinois    4-8        OVC        FCS        -0.465     217        179        227
+221        The Citadel         3-9        SoCon      FCS        -0.485     241        161        200
+222        East Texas A&M      3-9        SL         FCS        -0.486     238        162        228
+223        Alabama State       7-5        SWAC       FCS        -0.491     98         251        170
+224        Robert Morris       6-6        NEC        FCS        -0.494     130        243        245
+225        UT Martin           6-6        OVC        FCS        -0.495     211        195        193
+226        Sacred Heart        5-6        CAA        FCS        -0.501     146        238        218
+227        NC A&T              5-7        CAA        FCS        -0.507     168        234        257
 228        Fordham             4-8        PL         FCS        -0.516     208        199        248
-229        Merrimack           5-7        -          FCS        -0.520     225        190        223
-230        San Diego           6-5        PFL        FCS        -0.531     145        245        198
+229        Merrimack           5-7        -          FCS        -0.520     225        192        223
+230        San Diego           6-5        PFL        FCS        -0.528     145        245        198
 231        Stonehill           4-8        NEC        FCS        -0.533     183        233        240
-232        LIU                 5-8        NEC        FCS        -0.538     231        187        207
-233        Tennessee State     4-8        OVC        FCS        -0.539     229        188        252
-234        West Georgia        1-11       UAC        FCS        -0.558     254        167        149
-235        Delaware State      6-6        MEAC       FCS        -0.561     167        241        192
-236        Morgan State        6-6        MEAC       FCS        -0.562     162        243        237
-237        Towson              4-8        CAA        FCS        -0.564     212        210        196
-238        New Hampshire       5-7        CAA        FCS        -0.566     216        208        151
-239        Lafayette           4-7        PL         FCS        -0.567     205        220        168
-240        Norfolk State       5-7        MEAC       FCS        -0.569     109        258        249
-241        William & Mary      4-8        PL         FCS        -0.580     218        212        180
-242        Alcorn State        6-6        SWAC       FCS        -0.604     136        254        243
-243        Marist              6-6        PFL        FCS        -0.606     93         265        246
-244        Nicholls            4-8        SL         FCS        -0.609     246        186        210
-245        Columbia            5-5        Ivy        FCS        -0.628     232        213        229
-246        Florida A&M         4-8        SWAC       FCS        -0.632     214        231        251
-247        Valparaiso          5-6        PFL        FCS        -0.635     131        259        263
-248        Howard              5-7        MEAC       FCS        -0.643     221        229        244
-249        Georgetown          3-7        PL         FCS        -0.644     224        227        234
-250        Mercyhurst          2-10       NEC        FCS        -0.675     239        217        225
-251        Maine               1-10       CAA        FCS        -0.681     251        200        169
+232        LIU                 5-8        NEC        FCS        -0.537     231        189        207
+233        Tennessee State     4-8        OVC        FCS        -0.541     229        191        252
+234        West Georgia        1-11       UAC        FCS        -0.565     254        165        149
+235        Delaware State      6-6        MEAC       FCS        -0.567     167        241        192
+236        New Hampshire       5-7        CAA        FCS        -0.567     216        208        151
+237        Lafayette           4-7        PL         FCS        -0.567     205        220        168
+238        Towson              4-8        CAA        FCS        -0.568     212        211        196
+239        Morgan State        6-6        MEAC       FCS        -0.568     161        244        237
+240        Norfolk State       5-7        MEAC       FCS        -0.575     110        258        249
+241        William & Mary      4-8        PL         FCS        -0.582     218        210        180
+242        Alcorn State        6-6        SWAC       FCS        -0.597     136        254        243
+243        Nicholls            4-8        SL         FCS        -0.600     246        183        210
+244        Marist              6-6        PFL        FCS        -0.605     93         265        246
+245        Columbia            5-5        Ivy        FCS        -0.628     232        212        229
+246        Valparaiso          5-6        PFL        FCS        -0.631     131        259        263
+247        Florida A&M         4-8        SWAC       FCS        -0.631     214        231        251
+248        Georgetown          3-7        PL         FCS        -0.644     224        227        234
+249        Howard              5-7        MEAC       FCS        -0.648     221        229        244
+250        Mercyhurst          2-10       NEC        FCS        -0.677     239        219        225
+251        Maine               1-10       CAA        FCS        -0.683     251        201        169
 252        Wagner              4-8        NEC        FCS        -0.706     235        232        235
-253        Drake               3-8        PFL        FCS        -0.719     207        246        187
-254        Texas Southern      3-8        SWAC       FCS        -0.749     253        221        241
-255        New Haven           3-9        NEC        FCS        -0.754     248        226        242
-256        Bethune-Cookman     5-7        SWAC       FCS        -0.776     219        248        236
-257        VMI                 0-12       SoCon      FCS        -0.797     265        181        250
-258        Bucknell            1-11       PL         FCS        -0.806     261        215        238
-259        Northwestern State  0-12       SL         FCS        -0.831     266        171        258
-260        Morehead State      3-9        PFL        FCS        -0.845     196        263        256
-261        Presbyterian        4-7        PFL        FCS        -0.908     244        250        208
-262        Hampton             1-11       CAA        FCS        -0.964     262        239        259
-263        Stetson             1-11       PFL        FCS        -0.978     252        255        265
-264        Mississippi Valley  3-9        SWAC       FCS        -0.991     256        253        262
+253        Drake               3-8        PFL        FCS        -0.718     207        246        187
+254        Texas Southern      3-8        SWAC       FCS        -0.742     253        221        241
+255        New Haven           3-9        NEC        FCS        -0.755     248        226        242
+256        Bethune-Cookman     5-7        SWAC       FCS        -0.775     219        248        236
+257        Bucknell            1-11       PL         FCS        -0.807     261        215        238
+258        VMI                 0-12       SoCon      FCS        -0.808     265        185        250
+259        Northwestern State  0-12       SL         FCS        -0.823     266        166        258
+260        Morehead State      3-9        PFL        FCS        -0.847     196        263        256
+261        Presbyterian        4-7        PFL        FCS        -0.912     244        250        208
+262        Hampton             1-11       CAA        FCS        -0.966     262        240        259
+263        Stetson             1-11       PFL        FCS        -0.975     252        256        265
+264        Mississippi Valley  3-9        SWAC       FCS        -0.984     256        252        262
 265        Chicago State       3-8        -          FCS        -1.056     234        266        -
 266        Davidson            4-8        PFL        FCS        -1.067     255        264        264
