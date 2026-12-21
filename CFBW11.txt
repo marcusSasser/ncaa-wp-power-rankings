@@ -1,12 +1,17 @@
-Road Team            Home Team            Predicted    Win%         787-779
-Kennesaw State       Tulsa                -7.21        66.9%
-Buffalo              North Texas          -12.77       77.8%
-South Alabama        Fresno State         1.50         46.8%
-UConn                FAU                  -5.72        63.6%
-Cincinnati           Alabama              -20.33       88.8%
-Indiana              BYU                  -7.50        67.5%
-Iowa                 Tennessee            -5.59        63.3%
-Boise State          Texas                -14.30       80.4%
-South Dakota         South Dakota State   -9.04        70.7%
-Texas Tech           Miami FL             -7.24        66.9%
-SF Austin            Montana State        -2.26        55.7%
+Road Team            Home Team            Predicted    Win%         791-786
+App State            Middle Tennessee     -2.37        55.9%
+Western Michigan     Texas State          -9.48        71.6%
+Delaware             Miami OH             -8.44        69.5%
+Toledo               Georgia Southern     -9.88        72.4%
+Arizona State        Washington           1.39         47.0%
+Louisiana            Jax State            3.86         41.2%
+UTSA                 Air Force            2.40         44.6%
+Stanford             Oregon State         -8.67        69.9%
+Liberty              New Mexico           -1.62        54.2%
+Wyoming              Tulane               3.10         43.0%
+San Diego State      UNLV                 -3.69        59.0%
+Virginia             Northwestern         -4.91        61.8%
+James Madison        Pitt                 4.95         38.7%
+Illinois             North Carolina       -4.39        60.6%
+Marshall             Central Michigan     -0.90        52.5%
+Minnesota            UCF                  -1.16        53.1%
