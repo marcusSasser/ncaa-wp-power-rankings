@@ -1,17 +1,20 @@
-Road Team            Home Team            Predicted    Win%         791-786
-App State            Middle Tennessee     -2.37        55.9%
-Western Michigan     Texas State          -9.48        71.6%
-Delaware             Miami OH             -8.44        69.5%
-Toledo               Georgia Southern     -9.88        72.4%
-Arizona State        Washington           1.39         47.0%
-Louisiana            Jax State            3.86         41.2%
-UTSA                 Air Force            2.40         44.6%
-Stanford             Oregon State         -8.67        69.9%
-Liberty              New Mexico           -1.62        54.2%
-Wyoming              Tulane               3.10         43.0%
-San Diego State      UNLV                 -3.69        59.0%
-Virginia             Northwestern         -4.91        61.8%
-James Madison        Pitt                 4.95         38.7%
-Illinois             North Carolina       -4.39        60.6%
-Marshall             Central Michigan     -0.90        52.5%
-Minnesota            UCF                  -1.16        53.1%
+Road Team            Home Team            Predicted    Win%         798-795
+Army                 Virginia Tech        -6.34        65.0%
+Duke                 Arizona              -8.52        69.6%
+East Carolina        South Carolina       -20.96       89.5%
+Oklahoma State       Clemson              4.63         39.5%
+Houston              Oregon               0.66         48.8%
+Louisville           Auburn               -1.51        53.9%
+Penn State           Kentucky             -4.48        60.8%
+Miami FL             Utah                 -5.69        63.5%
+Florida              Nebraska             2.20         45.1%
+SMU                  UCLA                 -7.45        67.4%
+USC                  Mississippi          4.37         40.1%
+Baylor               Missouri             -1.88        54.8%
+Iowa                 Notre Dame           -8.04        68.6%
+BYU                  Georgia              -12.94       78.1%
+Texas                Wake Forest          5.50         37.5%
+Oklahoma             Wisconsin            3.18         42.8%
+Memphis              Louisiana Tech       -4.58        61.0%
+Ohio                 North Dakota State   -12.31       77.0%
+Iowa State           LSU                  -18.34       86.4%
