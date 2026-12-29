@@ -1,366 +1,366 @@
 Ranking    Team                Record     Conf       Rating     MoV        SoS        Last Year
-1          Houston             12-1       B12        0.815      5          8          5
-2          Arizona             10-2       B12        0.788      17         6          2
-3          Illinois            11-1       B10        0.759      4          25         6
-4          Kansas              10-2       B12        0.684      38         2          17
-5          St. John's          11-2       BE         0.673      19         16         9
-6          Florida             10-2       SEC        0.669      46         12         4
-7          Vanderbilt          12-0       SEC        0.662      2          92         11
-8          Virginia            12-1       ACC        0.653      9          53         14
-9          Utah State          11-1       P12        0.639      1          76         27
-10         Michigan State      11-1       B10        0.635      29         23         12
-11         Indiana             13-0       B10        0.623      8          43         32
-12         Duke                10-2       ACC        0.617      45         32         3
-13         UCLA                11-1       B10        0.602      14         49         24
-14         UConn               8-4        BE         0.598      63         18         7
-15         Texas Tech          9-2        B12        0.590      21         56         18
-16         Nebraska            12-1       B10        0.582      7          98         22
-17         Mississippi         11-1       SEC        0.580      3          66         67
-18         Iowa State          9-3        B12        0.568      31         57         13
-19         Alabama             8-4        SEC        0.564      139        1          10
-20         Gonzaga             7-5        P12        0.563      78         14         15
-21         Marquette           9-4        BE         0.559      10         50         90
-22         Michigan            7-5        B10        0.558      172        7          1
-23         Miami FL            10-3       ACC        0.552      13         68         33
-24         BYU                 10-3       B12        0.550      32         28         39
-25         Louisville          9-4        ACC        0.529      84         11         20
-26         LSU                 11-0       SEC        0.524      22         20         75
-27         West Virginia       11-2       B12        0.522      18         38         66
-28         Texas               12-0       SEC        0.517      12         85         43
-29         USC                 12-1       B10        0.503      23         45         64
-30         San Diego State     9-2        P12        0.485      57         27         44
-31         Tennessee           10-3       SEC        0.481      82         30         16
-32         Iowa                8-4        B10        0.478      56         58         23
-33         Cincinnati          11-1       B12        0.477      27         83         36
-34         North Carolina      8-4        ACC        0.470      110        19         26
-35         Purdue              7-6        B10        0.469      155        13         8
-36         Arkansas            8-4        SEC        0.462      106        31         19
-37         Auburn              8-4        SEC        0.454      67         41         34
-38         Texas A&M           11-1       SEC        0.450      36         89         38
-39         Baylor              8-3        B12        0.450      52         33         60
-40         Oklahoma State      10-3       B12        0.448      41         46         82
-41         Kentucky            9-3        SEC        0.439      113        17         41
-42         Virginia Tech       10-3       ACC        0.426      40         74         55
-43         Wisconsin           7-5        B10        0.414      151        26         21
-44         Ohio State          7-6        B10        0.406      144        21         25
-45         NC State            9-4        ACC        0.404      75         60         35
-46         Villanova           8-4        BE         0.398      109        51         29
-47         Murray State        13-1       MVC        0.383      11         142        126
-48         Saint Mary's        10-4       WCC        0.383      111        36         31
-49         Syracuse            10-2       ACC        0.380      16         131        77
-50         TCU                 10-2       B12        0.376      58         88         50
-51         Creighton           10-3       BE         0.374      146        9          84
-52         SMU                 11-2       ACC        0.373      53         97         49
-53         Arizona State       9-3        B12        0.367      59         86         59
-54         New Mexico          8-3        MW         0.366      101        61         47
-55         Memphis             7-5        Amer       0.360      165        4          114
-56         Missouri            7-6        SEC        0.353      131        37         42
-57         Nevada              11-2       MW         0.343      61         90         74
-58         Minnesota           9-4        B10        0.337      100        55         70
-59         Grand Canyon        10-2       MW         0.336      102        64         53
-60         Seton Hall          12-1       BE         0.332      94         70         58
-61         Notre Dame          10-3       ACC        0.332      87         52         95
-62         Wichita State       11-2       Amer       0.331      35         127        86
-63         Georgia             10-3       SEC        0.331      66         115        40
-64         South Carolina      10-2       SEC        0.330      44         108        93
-65         Xavier              9-4        BE         0.327      89         59         88
-66         Wake Forest         9-4        ACC        0.323      51         110        73
-67         VCU                 9-3        A10        0.322      70         118        45
-68         Florida State       9-4        ACC        0.321      79         100        54
-69         Texas State         14-2       P12        0.317      15         181        203
-70         Saint Louis         9-4        A10        0.315      85         106        37
-71         Cal                 10-3       ACC        0.303      88         84         69
-72         Rutgers             8-4        B10        0.286      71         73         137
-73         Santa Clara         8-5        WCC        0.285      197        44         28
-74         Pitt                12-1       ACC        0.278      105        67         111
-75         Boise State         9-3        P12        0.274      76         149        51
-76         Wyoming             10-3       MW         0.273      54         130        89
-77         High Point          13-1       BSth       0.272      20         215        76
-78         Stanford            9-4        ACC        0.271      132        75         61
-79         Mississippi State   9-4        SEC        0.267      115        69         102
-80         UC Santa Barbara    10-1       BW         0.267      6          255        139
-81         Providence          8-5        BE         0.264      168        40         81
-82         Oklahoma            8-4        SEC        0.257      138        105        48
-83         Seattle             10-3       WCC        0.250      34         187        110
-84         Washington          7-6        B10        0.248      141        79         63
-85         UCF                 7-6        B12        0.248      196        39         56
-86         Butler              8-5        BE         0.247      119        103        62
-87         George Washington   11-2       A10        0.246      30         204        92
-88         DePaul              8-4        BE         0.246      120        77         104
-89         Oregon State        13-0       P12        0.244      37         154        170
-90         George Mason        10-2       A10        0.237      28         208        113
-91         Boston College      10-3       ACC        0.235      48         152        141
-92         Davidson            11-2       A10        0.234      62         151        97
-93         Georgetown          9-4        BE         0.230      104        116        71
-94         Oregon              8-5        B10        0.226      143        72         101
-95         UC Irvine           9-3        BW         0.222      50         174        117
-96         Western Kentucky    8-4        CUSA       0.210      74         117        152
-97         Wright State        9-4        Horz       0.206      39         210        118
-98         Akron               9-3        MAC        0.203      33         304        52
-99         Miami OH            9-2        MAC        0.202      72         216        72
-100        Colorado            6-6        B12        0.199      229        35         85
-101        USF                 8-5        Amer       0.196      164        111        46
-102        Tulsa               9-4        Amer       0.193      65         213        57
-103        San Diego           9-4        WCC        0.174      92         104        244
-104        Kansas State        6-6        B12        0.173      249        29         105
-105        Clemson             6-7        ACC        0.170      281        48         30
-106        UNC Wilmington      12-1       CAA        0.167      25         287        120
-107        St. Bonaventure     9-4        A10        0.159      77         176        147
-108        Dayton              6-7        A10        0.155      201        87         78
-109        Maryland            6-7        B10        0.154      239        34         115
-110        UNLV                6-6        MW         0.144      279        22         119
-111        Colorado State      9-5        P12        0.141      244        47         87
-112        Illinois State      7-6        MVC        0.127      90         203        94
-113        Charlotte           11-2       Amer       0.126      93         166        168
-114        Penn State          9-4        B10        0.123      148        113        150
-115        Northwestern        6-7        B10        0.117      285        42         65
-116        Saint Joseph's      10-2       A10        0.109      64         286        100
-117        Siena               10-4       MAAC       0.102      145        125        154
-118        Belmont             9-4        MVC        0.095      122        223        68
-119        McNeese             10-2       Slnd       0.087      96         288        80
-120        Kent State          9-3        MAC        0.078      112        206        138
-121        North Texas         8-5        Amer       0.074      154        157        130
-122        Sam Houston         7-6        CUSA       0.074      211        114        112
-123        App State           9-4        SB         0.072      90         200        204
-124        Richmond            8-5        A10        0.070      128        180        169
-125        Fordham             12-2       A10        0.069      49         290        212
-126        Hawai'i             7-4        MW         0.068      129        238        109
-127        Liberty             9-4        CUSA       0.068      42         334        99
-128        James Madison       9-4        SB         0.063      60         270        206
-129        Temple              7-6        Amer       0.060      166        161        132
-130        Loyola Chicago      8-5        A10        0.046      114        159        288
-131        SF Austin           8-4        Slnd       0.043      118        295        83
-132        San Jose State      7-5        MW         0.043      169        123        230
-133        Utah                6-6        B12        0.042      252        102        129
-134        Pacific             9-5        WCC        0.042      81         292        116
-135        San Francisco       9-5        WCC        0.041      194        135        121
-136        Utah Valley         6-5        BW         0.040      242        136        103
-137        Marshall            7-6        SB         0.039      147        165        200
-138        Toledo              6-6        MAC        0.039      272        91         122
-139        Arkansas State      11-3       SB         0.038      127        214        134
-140        Drake               7-6        MVC        0.036      152        155        222
-141        Penn                9-4        Ivy        0.034      98         249        158
-142        UTEP                8-3        MW         0.034      99         193        242
-143        Rhode Island        10-2       A10        0.033      95         251        177
-144        Southern Illinois   7-5        MVC        0.033      171        194        127
-145        Furman              12-2       SoCon      0.031      26         345        160
-146        Louisiana Tech      9-5        SB         0.030      150        171        202
-147        Tennessee Tech      11-3       SoCon      0.028      24         322        323
-148        Old Dominion        9-4        SB         0.027      134        173        249
-149        Washington State    5-9        P12        0.024      271        78         144
-150        Fresno State        8-5        P12        0.023      185        179        131
-151        Kennesaw State      9-3        CUSA       0.020      117        277        135
-152        Bowling Green       5-6        MAC        0.012      234        119        167
-153        Fullerton           7-4        BW         0.010      188        138        219
-154        Charleston          8-5        CAA        0.010      103        267        179
-155        UTRGV               7-5        Slnd       0.006      179        201        136
-156        Montana State       6-6        BSky       0.003      142        245        140
-157        UMass               6-5        MAC        0.000      223        139        162
-158        New Mexico State    4-8        CUSA       -0.004     268        107        156
-159        William & Mary      8-5        CAA        -0.005     153        225        145
-160        Northern Iowa       5-8        MVC        -0.009     267        144        79
-161        Colgate             7-6        PL         -0.012     174        170        245
-162        Towson              7-5        CAA        -0.015     163        209        189
-163        Queens              8-7        ASun       -0.022     283        80         172
-164        Ohio                8-3        MAC        -0.023     130        247        215
-165        UC Davis            8-4        MW         -0.024     162        232        161
-166        UAB                 6-7        Amer       -0.026     230        163        128
-167        Oral Roberts        6-6        Sum        -0.028     183        122        309
-168        UIC                 9-4        MVC        -0.029     124        302        124
-169        FAU                 7-6        Amer       -0.033     270        137        107
-170        Duquesne            8-5        A10        -0.033     176        240        125
-171        Eastern Michigan    7-5        MAC        -0.035     191        175        239
-172        Tulane              7-6        Amer       -0.035     149        236        181
-173        South Alabama       7-7        SB         -0.035     208        178        159
-174        Portland State      9-5        BSky       -0.036     68         325        209
-175        Yale                8-6        Ivy        -0.038     177        253        91
-176        Campbell            6-7        CAA        -0.039     240        120        224
-177        CSUN                6-5        BW         -0.046     140        283        191
-178        Austin Peay         4-8        UAC        -0.046     222        202        133
-179        Central Arkansas    10-4       UAC        -0.047     97         317        148
-180        Valparaiso          8-4        MVC        -0.048     133        297        171
-181        Bethune-Cookman     2-10       SWAC       -0.050     340        24         199
-182        Middle Tennessee    9-5        CUSA       -0.050     157        259        143
-183        South Dakota State  10-4       Sum        -0.053     86         316        218
-184        Hofstra             4-8        CAA        -0.054     306        124        96
-185        Rice                9-4        Amer       -0.056     137        276        211
-186        Georgia Tech        7-6        ACC        -0.057     254        132        184
-187        Texas A&M-CC        6-6        Slnd       -0.061     178        242        188
-188        Delaware            8-5        CUSA       -0.061     123        263        278
-189        Oakland             1-12       Horz       -0.063     357        5          176
-190        Missouri State      5-6        CUSA       -0.067     248        188        164
-191        FIU                 8-4        CUSA       -0.072     193        235        183
-192        Jax State           7-6        CUSA       -0.073     206        205        197
-193        Drexel              6-6        CAA        -0.084     280        128        207
-194        St. Thomas          9-7        Sum        -0.087     135        299        106
-195        Denver              6-9        WCC        -0.090     243        158        213
-196        Princeton           8-5        Ivy        -0.093     160        248        264
-197        Western Michigan    9-3        MAC        -0.093     43         354        283
-198        Eastern Washington  5-8        BSky       -0.096     250        182        180
-199        Northeastern        5-8        CAA        -0.100     286        95         313
-200        Columbia            9-4        Ivy        -0.100     158        296        201
-201        Houston Christian   9-3        Slnd       -0.103     47         346        312
-202        Tennessee State     7-4        OVC        -0.104     108        341        220
-203        Cornell             8-4        Ivy        -0.105     83         356        173
-204        Cal Baptist         5-6        BW         -0.107     328        160        98
-205        La Salle            8-5        A10        -0.108     199        229        225
-206        SE Louisiana        6-7        Slnd       -0.109     311        71         295
-207        Boston University   9-4        PL         -0.110     159        262        287
-208        Bellarmine          8-7        ASun       -0.110     210        192        301
-209        Lamar               6-6        Slnd       -0.111     121        314        257
-210        Cal Poly            3-7        BW         -0.115     330        81         229
-211        Mercer              7-7        SoCon      -0.115     262        172        187
-212        Iona                6-8        MAAC       -0.115     290        126        205
-213        LMU                 6-8        WCC        -0.117     257        184        165
-214        American            7-6        PL         -0.117     231        183        270
-215        Merrimack           4-8        MAAC       -0.117     336        96         155
-216        Harvard             3-9        Ivy        -0.118     245        212        190
-217        UC San Diego        5-6        BW         -0.120     310        190        123
-218        UT Martin           9-6        OVC        -0.121     73         348        252
-219        Chattanooga         8-5        SoCon      -0.126     80         343        281
-220        North Dakota State  5-11       Sum        -0.126     282        134        108
-221        Portland            6-8        WCC        -0.128     225        224        182
-222        Elon                7-6        CAA        -0.129     220        207        255
-223        Vermont             5-10       AE         -0.129     228        195        248
-224        Samford             7-5        SoCon      -0.131     126        333        234
-225        Howard              7-7        MEAC       -0.132     214        241        174
-226        Pepperdine          10-4       WCC        -0.132     55         358        269
-227        Northern Arizona    5-7        BSky       -0.133     264        140        297
-228        East Carolina       5-8        Amer       -0.137     204        230        268
-229        Idaho               6-7        BSky       -0.137     116        351        153
-230        Georgia State       5-9        SB         -0.138     207        221        298
-231        Troy                5-8        SB         -0.139     296        177        146
-232        Utah Tech           7-7        BSky       -0.140     212        239        216
-233        Northern Illinois   9-4        Horz       -0.142     189        222        330
-234        Stony Brook         10-3       CAA        -0.143     69         359        241
-235        ETSU                9-5        SoCon      -0.147     181        313        151
-236        Buffalo             5-7        MAC        -0.154     221        275        214
-237        Youngstown State    8-6        Horz       -0.155     205        273        228
-238        UMass Lowell        8-7        AE         -0.160     170        294        308
-239        Green Bay           6-7        Horz       -0.160     227        265        208
-240        South Dakota        8-8        Sum        -0.161     192        279        259
-241        Coastal Carolina    8-6        SB         -0.161     202        284        217
-242        Long Beach State    4-7        BW         -0.165     334        82         273
-243        Tarleton State      8-5        UAC        -0.168     173        329        192
-244        Monmouth            1-12       CAA        -0.169     354        54         163
-245        Wofford             7-7        SoCon      -0.170     175        320        223
-246        Bradley             4-8        MVC        -0.171     295        226        142
-247        Marist              4-7        MAAC       -0.171     284        243        185
-248        Evansville          7-5        MVC        -0.173     209        246        300
-249        Northern Kentucky   8-6        Horz       -0.173     247        244        166
-250        Bakersfield         7-4        BW         -0.180     136        298        337
-251        New Orleans         3-9        Slnd       -0.181     324        146        195
-252        Sac State           3-7        BW         -0.181     246        233        274
-253        Detroit             2-8        Horz       -0.184     347        121        193
-254        Northern Colorado   7-7        BSky       -0.185     255        261        149
-255        UMKC                8-7        Sum        -0.188     198        257        358
-256        UT Arlington        7-6        UAC        -0.190     215        312        178
-257        Southern Miss       6-8        SB         -0.190     287        198        198
-258        UC Riverside        4-7        BW         -0.191     274        220        266
-259        Florida Gulf Coast  6-7        ASun       -0.193     226        285        231
-260        North Dakota        8-7        Sum        -0.195     241        234        240
-261        Montana             5-7        BSky       -0.196     275        264        210
-262        Omaha               6-8        Sum        -0.198     304        167        238
-263        Longwood            8-6        BSth       -0.198     167        328        251
-264        North Florida       9-5        ASun       -0.205     184        305        324
-265        LIU                 2-11       NEC        -0.206     352        63         235
-266        Quinnipiac          4-8        MAAC       -0.207     326        168        186
-267        Robert Morris       3-10       Horz       -0.208     329        145        175
-268        Little Rock         5-8        UAC        -0.215     251        211        326
-269        Milwaukee           2-11       Horz       -0.215     339        93         285
-270        Grambling           6-6        SWAC       -0.216     253        237        292
-271        Central Michigan    4-7        MAC        -0.217     323        148        258
-272        Western Carolina    6-7        SoCon      -0.217     187        331        247
-273        Radford             6-8        BSth       -0.221     216        307        237
-274        Weber State         4-9        BSky       -0.224     342        109        221
-275        Northwestern State  5-7        Slnd       -0.225     236        254        318
-276        Idaho State         4-9        BSky       -0.225     315        162        263
-277        Georgia Southern    5-10       SB         -0.227     293        199        236
-278        Louisiana           4-8        SB         -0.227     302        196        277
-279        Fairfield           8-4        MAAC       -0.231     237        311        253
-280        East Texas A&M      4-8        Slnd       -0.232     321        143        294
-281        Southern            2-11       SWAC       -0.232     355        62         254
-282        Dartmouth           7-6        Ivy        -0.234     107        360        289
-283        IUI                 7-6        Horz       -0.239     190        321        320
-284        Winthrop            3-11       BSth       -0.240     317        197        157
-285        Morehead State      6-8        OVC        -0.242     217        309        267
-286        Sacred Heart        4-9        MAAC       -0.247     263        266        293
-287        UTSA                5-7        Amer       -0.247     260        217        341
-288        Abilene Christian   7-6        UAC        -0.248     182        344        256
-289        Bucknell            4-9        PL         -0.251     315        141        331
-290        Alabama A&M         6-6        SWAC       -0.253     195        339        284
-291        Lipscomb            5-10       ASun       -0.256     308        186        226
-292        Eastern Kentucky    6-7        UAC        -0.257     203        327        290
-293        UMBC                6-8        AE         -0.257     294        252        194
-294        Jacksonville        4-10       ASun       -0.259     291        219        307
-295        FDU                 8-5        NEC        -0.259     232        280        339
-296        Saint Peter's       2-9        MAAC       -0.260     343        169        227
-297        Indiana State       5-8        MVC        -0.264     266        308        233
-298        Presbyterian        6-7        BSth       -0.265     259        300        262
-299        New Hampshire       6-8        AE         -0.275     233        293        347
-300        SE Missouri State   6-8        OVC        -0.277     269        303        232
-301        Lafayette           5-8        PL         -0.278     218        310        332
-302        PFW                 7-6        Horz       -0.280     180        352        272
-303        SIUE                7-7        OVC        -0.283     200        342        261
-304        Stetson             4-9        ASun       -0.284     335        153        296
-305        Niagara             6-7        MAAC       -0.286     261        272        338
-306        UNCG                4-9        SoCon      -0.290     300        256        282
-307        West Georgia        5-8        UAC        -0.291     258        315        265
-308        Brown               5-8        Ivy        -0.293     186        349        304
-309        Jackson State       2-10       SWAC       -0.294     362        10         321
-310        Chicago State       4-10       NEC        -0.297     348        99         342
-311        Lehigh              6-6        PL         -0.298     213        340        305
-312        Prairie View        4-8        SWAC       -0.298     298        278        291
-313        Charleston Southern 7-7        BSth       -0.300     224        338        243
-314        Wagner              3-9        NEC        -0.302     353        101        315
-315        Alabama State       4-9        SWAC       -0.303     331        164        314
-316        Manhattan           7-7        MAAC       -0.305     256        301        333
-317        UNC Asheville       5-9        BSth       -0.310     303        274        246
-318        Incarnate Word      1-12       Slnd       -0.315     358        94         275
-319        Air Force           7-5        MW         -0.318     273        289        340
-320        Bryant              6-8        AE         -0.321     319        189        350
-321        Lindenwood          6-8        OVC        -0.322     161        362        250
-322        Louisiana-Monroe    3-11       SB         -0.329     338        133        351
-323        North Alabama       6-7        UAC        -0.331     307        227        328
-324        NC A&T              7-5        CAA        -0.342     156        364        319
-325        SC State            4-9        MEAC       -0.349     297        260        353
-326        Eastern Illinois    3-11       OVC        -0.349     349        129        317
-327        Maine               5-9        AE         -0.350     299        250        357
-328        Texas Southern      1-11       SWAC       -0.350     360        65         310
-329        Le Moyne            5-9        NEC        -0.359     309        271        306
-330        Stonehill           6-7        NEC        -0.359     235        337        344
-331        Southern Utah       3-10       BSky       -0.367     289        318        316
-332        NJIT                3-11       AE         -0.369     351        150        311
-333        Cleveland State     6-6        Horz       -0.370     288        319        329
-334        Southern Indiana    4-9        OVC        -0.371     320        228        346
-335        Ball State          4-8        MAC        -0.372     332        258        299
-336        Nicholls            3-10       Slnd       -0.375     356        156        276
-337        Albany              4-11       AE         -0.379     312        269        325
-338        Mercyhurst          8-8        NEC        -0.384     301        306        279
-339        Mississippi Valley  0-11       SWAC       -0.394     363        3          365
-340        Delaware State      6-8        MEAC       -0.403     265        326        360
-341        The Citadel         6-7        SoCon      -0.405     238        355        335
-342        Coppin State        3-12       MEAC       -0.417     341        185        364
-343        Binghamton          8-5        AE         -0.419     219        350        361
-344        Western Illinois    3-11       OVC        -0.428     325        231        362
-345        CCSU                6-7        NEC        -0.429     305        336        303
-346        Hampton             4-9        CAA        -0.435     313        330        302
-347        Mount St. Mary's    4-9        MAAC       -0.438     344        281        260
-348        Alcorn State        0-13       SWAC       -0.438     365        15         334
-349        VMI                 8-5        SoCon      -0.440     124        365        359
-350        Army                6-8        PL         -0.457     277        347        354
-351        Rider               3-10       MAAC       -0.466     346        218        356
-352        New Haven           6-8        NEC        -0.471     278        357        327
-353        SC Upstate          5-9        BSth       -0.472     327        323        280
-354        Pine Bluff          2-12       SWAC       -0.473     361        112        286
-355        Navy                7-7        PL         -0.474     292        361        196
-356        Gardner-Webb        4-10       BSth       -0.475     333        268        363
-357        Loyola MD           4-8        PL         -0.485     322        332        345
-358        Canisius            4-9        MAAC       -0.494     345        291        336
-359        Norfolk State       5-11       MEAC       -0.508     314        335        322
-360        West Florida        4-10       ASun       -0.524     276        363        -
-361        NC Central          3-11       MEAC       -0.531     337        324        343
-362        Holy Cross          3-11       PL         -0.536     350        282        349
-363        Florida A&M         0-12       SWAC       -0.544     364        147        271
-364        Morgan State        4-9        MEAC       -0.555     318        353        355
-365        UMES                2-14       MEAC       -0.579     359        191        348
+1          Houston             12-1       B12        0.809      4          8          5
+2          Arizona             11-2       B12        0.779      16         4          2
+3          Illinois            11-1       B10        0.761      3          20         6
+4          St. John's          12-2       BE         0.693      19         13         9
+5          Kansas              11-2       B12        0.672      30         6          17
+6          Virginia            12-1       ACC        0.663      8          41         14
+7          Florida             11-2       SEC        0.645      29         21         4
+8          Michigan State      12-1       B10        0.632      23         23         12
+9          Vanderbilt          13-0       SEC        0.631      2          103        11
+10         Duke                11-2       ACC        0.625      44         18         3
+11         Indiana             14-0       B10        0.624      5          55         32
+12         UConn               9-4        BE         0.622      45         15         7
+13         UCLA                12-1       B10        0.603      10         58         24
+14         Utah State          11-2       P12        0.602      7          66         27
+15         Mississippi         12-1       SEC        0.598      1          74         67
+16         Marquette           10-4       BE         0.586      9          35         90
+17         Nebraska            12-1       B10        0.583      6          95         22
+18         Texas Tech          9-3        B12        0.575      42         27         18
+19         Gonzaga             7-5        P12        0.567      75         11         15
+20         Iowa State          10-3       B12        0.562      26         57         13
+21         BYU                 11-3       B12        0.558      24         32         39
+22         Michigan            8-5        B10        0.543      139        10         1
+23         Miami FL            11-3       ACC        0.534      12         86         33
+24         Louisville          9-4        ACC        0.531      88         9          20
+25         USC                 13-1       B10        0.517      22         50         64
+26         Texas               13-0       SEC        0.515      11         99         43
+27         Alabama             8-5        SEC        0.511      175        1          10
+28         West Virginia       12-2       B12        0.503      21         56         66
+29         LSU                 12-0       SEC        0.502      32         24         75
+30         Iowa                9-4        B10        0.501      51         36         23
+31         Tennessee           10-3       SEC        0.482      85         26         16
+32         San Diego State     10-2       P12        0.474      58         33         44
+33         Purdue              8-6        B10        0.466      132        16         8
+34         Cincinnati          12-1       B12        0.457      31         88         36
+35         North Carolina      9-4        ACC        0.454      83         31         26
+36         Oklahoma State      10-3       B12        0.450      39         44         82
+37         Auburn              9-4        SEC        0.446      53         62         34
+38         Arkansas            9-4        SEC        0.446      89         40         19
+39         Texas A&M           12-1       SEC        0.421      41         96         38
+40         Baylor              9-3        B12        0.414      40         81         60
+41         Wisconsin           8-5        B10        0.412      128        29         21
+42         Kentucky            10-3       SEC        0.408      121        19         41
+43         Virginia Tech       11-3       ACC        0.408      36         89         55
+44         NC State            10-4       ACC        0.406      57         70         35
+45         Villanova           9-4        BE         0.405      106        39         29
+46         Ohio State          8-6        B10        0.395      120        28         25
+47         Syracuse            11-2       ACC        0.387      15         145        77
+48         Murray State        13-1       MVC        0.387      13         134        126
+49         Memphis             8-5        Amer       0.382      133        7          114
+50         New Mexico          10-3       MW         0.378      92         53         47
+51         SMU                 12-2       ACC        0.378      56         82         49
+52         Saint Mary's        11-4       WCC        0.375      98         43         31
+53         Creighton           10-4       BE         0.373      168        5          84
+54         TCU                 11-2       B12        0.368      59         93         50
+55         Missouri            8-6        SEC        0.354      110        51         42
+56         Grand Canyon        11-2       MW         0.349      79         71         53
+57         Arizona State       10-3       B12        0.347      62         92         59
+58         Nevada              11-2       MW         0.345      60         85         74
+59         Xavier              10-4       BE         0.344      96         45         88
+60         South Carolina      11-2       SEC        0.339      28         125        93
+61         Minnesota           9-4        B10        0.339      104        54         70
+62         Georgia             10-3       SEC        0.334      66         110        40
+63         Notre Dame          11-3       ACC        0.331      77         63         95
+64         Texas State         14-2       P12        0.315      18         180        203
+65         VCU                 10-3       A10        0.313      55         140        45
+66         Wichita State       11-3       Amer       0.312      43         124        86
+67         Wake Forest         10-4       ACC        0.308      52         119        73
+68         Seton Hall          12-2       BE         0.301      138        46         58
+69         Florida State       10-4       ACC        0.297      84         101        54
+70         Cal                 11-3       ACC        0.292      93         83         69
+71         Rutgers             8-4        B10        0.292      72         72         137
+72         George Washington   12-2       A10        0.285      34         167        92
+73         Pitt                13-1       ACC        0.282      87         79         111
+74         Mississippi State   9-4        SEC        0.281      118        61         102
+75         Saint Louis         10-4       A10        0.274      73         131        37
+76         Stanford            10-4       ACC        0.266      124        80         61
+77         UCF                 8-6        B12        0.264      167        47         56
+78         Santa Clara         10-5       WCC        0.263      192        34         28
+79         UC Santa Barbara    10-2       BW         0.260      14         230        139
+80         Providence          8-6        BE         0.256      194        25         81
+81         High Point          14-1       BSth       0.255      20         238        76
+82         Washington          7-6        B10        0.255      143        76         63
+83         Oregon State        13-2       P12        0.252      61         115        170
+84         Seattle             11-3       WCC        0.248      38         182        110
+85         DePaul              9-4        BE         0.247      101        102        104
+86         Oklahoma            8-5        SEC        0.243      166        78         48
+87         Oregon              8-5        B10        0.239      144        65         101
+88         Butler              8-6        BE         0.237      148        75         62
+89         Wyoming             10-4       MW         0.236      67         139        89
+90         UC Irvine           9-3        BW         0.233      50         163        117
+91         Colorado            7-6        B12        0.220      200        42         85
+92         Davidson            12-2       A10        0.219      70         142        97
+93         Akron               9-3        MAC        0.219      35         300        52
+94         Boston College      11-3       ACC        0.218      54         159        141
+95         Western Kentucky    9-4        CUSA       0.214      78         113        152
+96         Boise State         9-5        P12        0.213      125        118        51
+97         Wright State        9-5        Horz       0.212      47         190        118
+98         George Mason        12-2       A10        0.209      17         295        113
+99         Miami OH            10-2       MAC        0.208      76         193        72
+100        Georgetown          9-5        BE         0.198      154        94         71
+101        San Diego           10-4       WCC        0.192      94         104        244
+102        Tulsa               10-4       Amer       0.189      65         204        57
+103        Kansas State        7-6        B12        0.181      222        38         105
+104        UNC Wilmington      12-1       CAA        0.173      27         286        120
+105        St. Bonaventure     9-4        A10        0.166      74         169        147
+106        USF                 9-5        Amer       0.165      169        114        46
+107        Maryland            6-7        B10        0.165      236        30         115
+108        Dayton              7-7        A10        0.155      190        91         78
+109        Clemson             7-7        ACC        0.146      268        52         30
+110        Colorado State      9-5        P12        0.138      242        48         87
+111        UNLV                7-6        MW         0.134      273        22         119
+112        Charlotte           12-2       Amer       0.133      86         176        168
+113        Northwestern        6-7        B10        0.127      281        37         65
+114        Illinois State      8-6        MVC        0.124      91         203        94
+115        Penn State          9-5        B10        0.123      170        105        150
+116        Saint Joseph's      11-2       A10        0.118      68         262        100
+117        Siena               10-4       MAAC       0.109      150        122        154
+118        Richmond            9-5        A10        0.082      117        184        169
+119        San Jose State      8-5        MW         0.082      140        127        230
+120        Fordham             12-2       A10        0.082      48         280        212
+121        James Madison       10-4       SB         0.081      46         285        206
+122        Temple              8-6        Amer       0.081      153        146        132
+123        McNeese             11-2       Slnd       0.079      100        281        80
+124        Kent State          10-3       MAC        0.078      123        197        138
+125        Belmont             9-5        MVC        0.069      142        205        68
+126        Hawai'i             8-4        MW         0.068      119        250        109
+127        Liberty             10-4       CUSA       0.065      33         352        99
+128        Tennessee Tech      12-3       SoCon      0.065      25         315        323
+129        App State           9-5        SB         0.063      107        202        204
+130        Loyola Chicago      8-5        A10        0.060      115        144        288
+131        Penn                10-4       Ivy        0.058      90         239        158
+132        Pacific             10-5       WCC        0.056      69         287        116
+133        Sam Houston         8-6        CUSA       0.049      186        149        112
+134        Fresno State        9-5        P12        0.047      179        143        131
+135        UTEP                8-4        MW         0.046      114        188        242
+136        Drake               8-6        MVC        0.046      151        155        222
+137        Toledo              6-6        MAC        0.042      266        90         122
+138        Louisiana Tech      10-5       SB         0.039      145        178        202
+139        San Francisco       9-6        WCC        0.035      206        123        121
+140        Rhode Island        11-2       A10        0.035      105        240        177
+141        North Texas         9-5        Amer       0.029      126        236        130
+142        Marshall            8-6        SB         0.028      127        208        200
+143        Washington State    6-9        P12        0.027      245        84         144
+144        Utah                7-6        B12        0.025      237        111        129
+145        Charleston          8-6        CAA        0.024      116        231        179
+146        SF Austin           8-5        Slnd       0.022      135        288        83
+147        Southern Illinois   7-6        MVC        0.020      187        189        127
+148        Utah Valley         7-5        BW         0.020      212        194        103
+149        Furman              12-3       SoCon      0.014      37         353        160
+150        UIC                 10-4       MVC        0.011      97         299        124
+151        Kennesaw State      10-3       CUSA       0.009      80         320        135
+152        Bowling Green       6-6        MAC        0.007      198        168        167
+153        Montana State       7-6        BSky       0.006      112        293        140
+154        Ohio                9-3        MAC        0.005      113        245        215
+155        Fullerton           8-4        BW         -0.002     141        215        219
+156        Colgate             7-7        PL         -0.003     183        151        245
+157        William & Mary      9-5        CAA        -0.004     156        216        145
+158        UTRGV               7-6        Slnd       -0.008     193        199        136
+159        New Mexico State    5-8        CUSA       -0.009     227        136        156
+160        CSUN                7-5        BW         -0.012     122        275        191
+161        Tulane              7-7        Amer       -0.015     160        211        181
+162        UMass               7-5        MAC        -0.015     184        209        162
+163        Old Dominion        10-4       SB         -0.015     136        224        249
+164        UC Davis            8-5        MW         -0.017     176        212        161
+165        Arkansas State      12-3       SB         -0.019     108        298        134
+166        UAB                 7-7        Amer       -0.020     214        170        128
+167        FAU                 7-6        Amer       -0.027     262        135        107
+168        Portland State      9-5        BSky       -0.027     63         330        209
+169        Bethune-Cookman     2-11       SWAC       -0.028     334        17         199
+170        Campbell            6-7        CAA        -0.030     239        120        224
+171        South Alabama       7-7        SB         -0.031     211        177        159
+172        Yale                8-6        Ivy        -0.032     173        257        91
+173        Oral Roberts        7-6        Sum        -0.034     146        195        309
+174        Central Arkansas    10-4       UAC        -0.036     102        319        148
+175        Towson              7-6        CAA        -0.037     202        192        189
+176        Northern Iowa       6-8        MVC        -0.039     258        150        79
+177        Valparaiso          9-4        MVC        -0.041     137        290        171
+178        Middle Tennessee    9-5        CUSA       -0.041     157        254        143
+179        Jax State           8-6        CUSA       -0.047     209        181        197
+180        South Dakota State  11-4       Sum        -0.049     99         311        218
+181        Austin Peay         5-8        UAC        -0.050     216        210        133
+182        Texas A&M-CC        7-6        Slnd       -0.052     177        234        188
+183        Delaware            8-5        CUSA       -0.052     129        261        278
+184        Queens              8-8        ASun       -0.056     280        97         172
+185        Eastern Michigan    8-5        MAC        -0.056     147        255        239
+186        Georgia Tech        8-6        ACC        -0.063     247        138        184
+187        Rice                9-5        Amer       -0.071     149        276        211
+188        Northeastern        5-9        CAA        -0.071     285        77         313
+189        Oakland             1-13       Horz       -0.079     358        3          176
+190        Columbia            9-4        Ivy        -0.084     158        291        201
+191        Houston Christian   9-4        Slnd       -0.085     64         334        312
+192        Lamar               7-6        Slnd       -0.086     130        304        257
+193        Denver              6-9        WCC        -0.087     240        158        213
+194        Cal Poly            3-8        BW         -0.088     323        67         229
+195        Western Michigan    9-4        MAC        -0.089     71         344        283
+196        Tennessee State     7-4        OVC        -0.091     111        349        220
+197        Boston University   9-4        PL         -0.095     161        247        287
+198        Duquesne            9-5        A10        -0.095     172        303        125
+199        Drexel              7-6        CAA        -0.098     267        153        207
+200        LMU                 7-8        WCC        -0.099     250        165        165
+201        Princeton           8-6        Ivy        -0.100     189        233        264
+202        UT Martin           9-7        OVC        -0.102     81         345        252
+203        Pepperdine          11-4       WCC        -0.102     49         357        269
+204        Hofstra             4-9        CAA        -0.104     316        129        96
+205        Cornell             8-5        Ivy        -0.108     103        356        173
+206        FIU                 9-4        CUSA       -0.108     152        322        183
+207        Eastern Washington  5-9        BSky       -0.111     260        171        180
+208        Iona                6-8        MAAC       -0.112     288        126        205
+209        La Salle            8-6        A10        -0.113     234        196        225
+210        St. Thomas          9-8        Sum        -0.113     159        277        106
+211        Missouri State      5-7        CUSA       -0.113     282        185        164
+212        Northern Arizona    5-8        BSky       -0.117     284        109        297
+213        Harvard             3-10       Ivy        -0.117     269        179        190
+214        Portland            7-8        WCC        -0.117     217        225        182
+215        Samford             8-5        SoCon      -0.119     131        333        234
+216        Merrimack           5-8        MAAC       -0.120     320        106        155
+217        Northern Illinois   9-5        Horz       -0.120     223        173        330
+218        Idaho               6-8        BSky       -0.124     134        342        153
+219        Elon                7-7        CAA        -0.127     225        206        255
+220        East Carolina       5-8        Amer       -0.127     207        237        268
+221        Vermont             5-10       AE         -0.127     229        198        248
+222        American            7-7        PL         -0.129     251        174        270
+223        Chattanooga         8-6        SoCon      -0.129     95         348        281
+224        Georgia State       6-9        SB         -0.129     188        251        298
+225        Cal Baptist         5-7        BW         -0.130     340        121        98
+226        Howard              8-7        MEAC       -0.131     213        241        174
+227        Utah Tech           7-7        BSky       -0.135     215        243        216
+228        Mercer              7-8        SoCon      -0.137     274        164        187
+229        Troy                6-8        SB         -0.139     264        201        146
+230        Bellarmine          9-7        ASun       -0.139     180        265        301
+231        Buffalo             5-8        MAC        -0.145     228        246        214
+232        ETSU                10-5       SoCon      -0.146     181        307        151
+233        Youngstown State    8-6        Horz       -0.148     208        272        228
+234        South Dakota        8-8        Sum        -0.148     195        268        259
+235        UMass Lowell        8-7        AE         -0.153     171        296        308
+236        Marist              4-8        MAAC       -0.153     292        200        185
+237        UC San Diego        5-7        BW         -0.154     322        175        123
+238        SE Louisiana        6-9        Slnd       -0.154     326        69         295
+239        Bakersfield         7-5        BW         -0.156     162        267        337
+240        Tarleton State      9-5        UAC        -0.156     164        329        192
+241        Stony Brook         10-4       CAA        -0.160     82         359        241
+242        Evansville          7-6        MVC        -0.162     220        235        300
+243        Northwestern State  6-7        Slnd       -0.165     203        244        318
+244        Coastal Carolina    8-7        SB         -0.167     210        274        217
+245        Northern Kentucky   8-6        Horz       -0.169     244        248        166
+246        Green Bay           6-8        Horz       -0.169     232        259        208
+247        North Florida       9-6        ASun       -0.170     197        270        324
+248        Monmouth            2-12       CAA        -0.172     350        59         163
+249        Northern Colorado   7-7        BSky       -0.175     254        256        149
+250        North Dakota State  5-12       Sum        -0.176     293        132        108
+251        Bradley             4-9        MVC        -0.178     291        229        142
+252        UC Riverside        4-8        BW         -0.179     298        161        266
+253        Long Beach State    4-8        BW         -0.182     337        87         273
+254        Western Carolina    7-7        SoCon      -0.182     163        335        247
+255        Montana             6-7        BSky       -0.184     226        302        210
+256        Louisiana           4-9        SB         -0.185     299        152        277
+257        UMKC                9-7        Sum        -0.185     199        269        358
+258        Detroit             2-9        Horz       -0.185     354        98         193
+259        Milwaukee           2-12       Horz       -0.186     341        64         285
+260        LIU                 2-12       NEC        -0.187     352        49         235
+261        Sac State           3-8        BW         -0.189     277        217        274
+262        Grambling           7-6        SWAC       -0.190     246        228        292
+263        New Orleans         3-10       Slnd       -0.192     319        148        195
+264        Longwood            8-7        BSth       -0.193     174        326        251
+265        Southern Miss       6-9        SB         -0.194     306        156        198
+266        Florida Gulf Coast  6-8        ASun       -0.197     231        282        231
+267        IUI                 8-6        Horz       -0.202     165        325        320
+268        Bucknell            5-9        PL         -0.203     297        137        331
+269        Central Michigan    4-8        MAC        -0.204     330        117        258
+270        Fairfield           9-4        MAAC       -0.208     219        309        253
+271        Omaha               6-9        Sum        -0.210     305        160        238
+272        Little Rock         5-9        UAC        -0.211     279        187        326
+273        Sacred Heart        4-10       MAAC       -0.212     259        227        293
+274        Weber State         4-9        BSky       -0.215     342        108        221
+275        Dartmouth           7-6        Ivy        -0.217     109        362        289
+276        UT Arlington        8-6        UAC        -0.218     204        336        178
+277        Radford             7-8        BSth       -0.219     221        305        237
+278        Southern            2-11       SWAC       -0.219     355        60         254
+279        Idaho State         4-9        BSky       -0.221     315        162        263
+280        Wofford             7-8        SoCon      -0.222     201        323        223
+281        North Dakota        8-8        Sum        -0.223     265        226        240
+282        East Texas A&M      4-9        Slnd       -0.225     318        130        294
+283        Georgia Southern    5-10       SB         -0.227     289        207        236
+284        Robert Morris       3-11       Horz       -0.234     336        133        175
+285        Abilene Christian   8-6        UAC        -0.242     182        351        256
+286        Morehead State      7-8        OVC        -0.242     191        338        267
+287        FDU                 8-6        NEC        -0.243     263        223        339
+288        Quinnipiac          4-9        MAAC       -0.244     335        166        186
+289        UTSA                6-7        Amer       -0.251     233        273        341
+290        Indiana State       5-9        MVC        -0.251     286        249        233
+291        Presbyterian        6-8        BSth       -0.251     271        264        262
+292        Jacksonville        4-10       ASun       -0.252     283        221        307
+293        Alabama A&M         6-7        SWAC       -0.255     230        317        284
+294        Saint Peter's       3-9        MAAC       -0.260     321        219        227
+295        Lafayette           5-9        PL         -0.267     238        292        332
+296        Brown               6-8        Ivy        -0.267     178        354        304
+297        UMBC                6-9        AE         -0.270     308        214        194
+298        Lipscomb            5-11       ASun       -0.272     312        191        226
+299        Air Force           8-5        MW         -0.273     243        283        340
+300        Niagara             6-7        MAAC       -0.277     257        271        338
+301        New Hampshire       6-9        AE         -0.277     248        284        347
+302        West Georgia        6-8        UAC        -0.277     252        310        265
+303        Eastern Kentucky    6-8        UAC        -0.283     224        331        290
+304        Wagner              4-9        NEC        -0.283     346        107        315
+305        SIUE                7-8        OVC        -0.284     205        346        261
+306        Chicago State       4-11       NEC        -0.284     353        73         342
+307        Prairie View        4-9        SWAC       -0.288     313        220        291
+308        PFW                 7-7        Horz       -0.291     218        350        272
+309        Lehigh              6-7        PL         -0.292     249        318        305
+310        Alabama State       4-10       SWAC       -0.294     332        141        314
+311        Jackson State       2-11       SWAC       -0.295     362        12         321
+312        Manhattan           7-7        MAAC       -0.295     255        301        333
+313        SE Missouri State   7-8        OVC        -0.299     241        327        232
+314        Stetson             4-10       ASun       -0.299     333        157        296
+315        Winthrop            4-11       BSth       -0.305     294        289        157
+316        Incarnate Word      2-12       Slnd       -0.307     357        100        275
+317        Louisiana-Monroe    3-11       SB         -0.314     339        128        351
+318        Stonehill           6-8        NEC        -0.317     235        324        344
+319        SC State            4-10       MEAC       -0.323     303        222        353
+320        UNCG                5-9        SoCon      -0.324     278        312        282
+321        Bryant              6-9        AE         -0.324     324        172        350
+322        North Alabama       7-7        UAC        -0.328     301        252        328
+323        UNC Asheville       5-10       BSth       -0.329     309        260        246
+324        Texas Southern      2-11       SWAC       -0.330     359        68         310
+325        NC A&T              7-6        CAA        -0.330     185        360        319
+326        Charleston Southern 7-8        BSth       -0.341     253        340        243
+327        Lindenwood          6-9        OVC        -0.341     196        361        250
+328        Maine               5-10       AE         -0.342     300        242        357
+329        Le Moyne            5-10       NEC        -0.348     317        232        306
+330        Ball State          4-8        MAC        -0.359     329        258        299
+331        Nicholls            3-10       Slnd       -0.361     356        147        276
+332        Southern Utah       3-11       BSky       -0.361     290        313        316
+333        Cleveland State     6-7        Horz       -0.362     302        294        329
+334        Mississippi Valley  0-12       SWAC       -0.370     363        2          365
+335        Albany              4-11       AE         -0.370     310        266        325
+336        Mercyhurst          8-8        NEC        -0.376     296        306        279
+337        NJIT                3-12       AE         -0.376     348        154        311
+338        Eastern Illinois    4-11       OVC        -0.377     328        218        317
+339        Delaware State      6-8        MEAC       -0.392     261        328        360
+340        The Citadel         6-8        SoCon      -0.395     270        343        335
+341        Binghamton          8-6        AE         -0.402     256        341        361
+342        Southern Indiana    5-9        OVC        -0.403     295        321        346
+343        CCSU                6-7        NEC        -0.411     304        339        303
+344        VMI                 8-6        SoCon      -0.413     155        365        359
+345        Coppin State        3-13       MEAC       -0.421     344        183        364
+346        Hampton             4-9        CAA        -0.424     311        337        302
+347        Mount St. Mary's    4-9        MAAC       -0.426     345        279        260
+348        Alcorn State        0-13       SWAC       -0.426     365        14         334
+349        Army                6-8        PL         -0.441     271        355        354
+350        Western Illinois    4-11       OVC        -0.447     307        314        362
+351        Rider               3-10       MAAC       -0.452     347        213        356
+352        Navy                7-7        PL         -0.455     287        363        196
+353        New Haven           6-8        NEC        -0.461     275        358        327
+354        SC Upstate          5-10       BSth       -0.465     338        297        280
+355        Gardner-Webb        4-10       BSth       -0.465     331        263        363
+356        Pine Bluff          2-12       SWAC       -0.474     361        116        286
+357        Loyola MD           4-9        PL         -0.476     327        316        345
+358        Canisius            4-10       MAAC       -0.491     351        253        336
+359        Norfolk State       5-12       MEAC       -0.497     314        332        322
+360        Holy Cross          3-11       PL         -0.521     349        278        349
+361        West Florida        4-11       ASun       -0.522     276        364        -
+362        NC Central          3-12       MEAC       -0.535     343        308        343
+363        Florida A&M         0-13       SWAC       -0.545     364        112        271
+364        Morgan State        4-10       MEAC       -0.547     325        347        355
+365        UMES                2-15       MEAC       -0.594     360        186        348
